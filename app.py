@@ -213,7 +213,7 @@ with tab2:
 
         st.subheader(f" ✅  Kết quả đánh giá ({current_model_type}) — Chế độ toàn bộ dữ liệu")
         m1, m2, m3, m4 = st.columns(4)
-        m1.metric("R² Score (Giống Excel)", f"{r['R2']:.4f}")
+        m1.metric("R² Score", f"{r['R2']:.4f}")
         m2.metric("RMSE", f"{r['RMSE']:.2f}")
         m3.metric("MAE", f"{r['MAE']:.2f}")
         m4.metric("MAPE", f"{r['MAPE']}%" if r.get("MAPE") and r["MAPE"] != "N/A" else "N/A")
