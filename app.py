@@ -23,8 +23,8 @@ from src.train import (
 from src.evaluate import evaluate
 from src.feature_importance import get_importance, analyze
 
-st.set_page_config(page_title="Paper Print Quality Suite (Excel Mode)", layout="wide")
-st.title(" 📄  Paper Print Quality — Multi-Model Analysis (Excel Mode)")
+st.set_page_config(page_title="Paper Print Quality Suite", layout="wide")
+st.title(" 📄  Paper Print Quality — Multi-Model Analysis")
 st.markdown("Xây dựng mô hình dự đoán từ toàn bộ dữ liệu")
 
 # Khởi tạo Session State để lưu giữ kết quả khi chuyển Tab
