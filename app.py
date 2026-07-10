@@ -155,9 +155,9 @@ with tab2:
 
                     importance_table = pd.DataFrame({
                         "Tính chất giấy": input_cols,
-                        "Mức độ ảnh hưởng thực tế": imp_means,
+                        "Permutation_importance (Mức độ ảnh hưởng thực tế)": imp_means,
                         "Phần trăm (%)": np.round((imp_means / total_imp) * 100, 2)
-                    }).sort_values(by="Mức độ ảnh hưởng thực tế", ascending=False)
+                    }).sort_values(by="Permutation_importance (Mức độ ảnh hưởng thực tế)", ascending=False)
                     
 
                 elif model_type == "Random Forest":
@@ -172,9 +172,9 @@ with tab2:
                     
                     importance_table = pd.DataFrame({
                         "Tính chất giấy": list(imp_dict.keys()),
-                        "Mức độ ảnh hưởng thực tế": list(imp_dict.values()),
+                        "Feature Importance (Mức độ ảnh hưởng thực tế)": list(imp_dict.values()),
                         "Phần trăm (%)": np.round([v / total_imp * 100 for v in imp_dict.values()], 2)
-                    }).sort_values(by="Mức độ ảnh hưởng thực tế", ascending=False)
+                    }).sort_values(by="Feature Importance (Mức độ ảnh hưởng thực tế)", ascending=False)
 
                 # Dự đoán trên chính tập học (Giống Excel)
                 y_pred = best_model.predict(X_all_s)
