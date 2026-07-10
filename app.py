@@ -119,7 +119,7 @@ with tab2:
         elif not input_cols or not target_col:
             st.warning("Chọn đủ cột đầu vào và cột mục tiêu")
         else:
-            with st.spinner("Đang xử lý dữ liệu theo cách tính Excel..."):
+            with st.spinner("Đang xử lý dữ liệu..."):
                 df = handle_missing(df_raw.copy())
                 
                 # CÁCH TÍNH EXCEL: Dùng 100% dữ liệu để huấn luyện
